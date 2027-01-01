@@ -47,10 +47,10 @@
     "@types/lodash.startcase": "4.4.9",
     "@vscode/vsce": "4.1.1",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.2",
+    "lint-staged": "^17.7.1",
     "lodash.startcase": "4.4.0",
-    "nodemon": "3.1.14",
-    "prettier": "^3.10.1",
+    "nodemon": "3.1.15",
+    "prettier": "^3.10.3",
     "ts-node": "10.9.2"
   },
   "scripts": {
